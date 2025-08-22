@@ -1,0 +1,19 @@
+
+# Ignorer les fichiers cache de Python
+__pycache__/
+*.pyc
+
+# Ignorer les fichiers de sortie et de débogage
+output_*.jpg
+debug_*.png
+
+
+# Exclure les checkpoints de modèles
+saved_models/*/*.pth
+
+# Autres fichiers à ignorer
+.ipynb_checkpoints/
+*.log
+*.tmp
+
+mon_dataset/

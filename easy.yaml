@@ -1,0 +1,62 @@
+# --- Données d'entraînement et de validation ---
+experiment_name: 'mon_experience'
+# Ces chemins sont relatifs au dossier EasyOCR/trainer/ où le script sera lancé.
+train_data: 'mon_dataset/train/'
+valid_data: 'mon_dataset/val/'
+
+# ✅ Paramètres pour la sélection des données
+select_data: 'train'
+batch_ratio: '1'
+total_data_usage_ratio: '1.0'
+# --- Langues et Caractères ---
+# Important : listez tous les caractères que votre modèle doit apprendre.
+# J'ai inclus l'anglais, le français et l'espagnol de base.
+character: '0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!"$%&''()*+,-./:;<=>?@[\]^_`{}~éèàçùâêîôûëïüñ¿¡'
+
+# --- ✅ PARAMÈTRE DE FINE-TUNING ---
+# C'est la ligne la plus importante : elle indique quel modèle de base améliorer.
+# On part du modèle multilingue (latin) d'EasyOCR pour supporter le français et l'espagnol.
+continue_model: 'trainer/modelspre/latin_g2.pth'
+
+# ✅ CORRECTION : Passage à l'optimiseur Adam avec un taux d'apprentissage plus stable
+optim: 'adam'
+lr: 0.0001
+
+# --- ✅ CORRECTION : Augmenter la longueur maximale des mots ---
+# Permet au modèle de gérer des textes plus longs, comme les onomatopées.
+batch_max_length: 1000
+
+# --- ✅ CORRECTION : Paramètres pour un retour d'information plus rapide ---
+# Affiche la progression toutes les 100 étapes.
+valInterval: 100
+# Limite l'entraînement à 5000 itérations pour un test rapide.
+num_iter: 200
+
+# --- Paramètres du Modèle ---
+# Gardez ces valeurs par défaut pour un premier entraînement.
+Transformation: 'TPS'
+FeatureExtraction: 'ResNet'
+SequenceModeling: 'BiLSTM'
+Prediction: 'Attn'
+num_fiducial: 20
+input_channel: 1
+output_channel: 512
+hidden_size: 256
+
+# --- Paramètres d'Entraînement ---
+# Le nom de votre modèle final.
+data_filtering_off: true
+PAD: True
+contrast_adjust: True
+saved_model: 'modeles_entraines/mon_modele_webtoon.pth'
+# Le nombre de fois où le modèle verra l'ensemble des données.
+num_epoch: 300
+# ✅ CORRECTION : Taille du lot réduite pour éviter les erreurs de mémoire.
+batch_size: 4
+# Le nombre de "workers" pour charger les données.
+workers: 0
+# La taille des images pendant l'entraînement.
+imgH: 32
+imgW: 100
+
+# ... (autres paramètres que vous pouvez laisser par défaut)

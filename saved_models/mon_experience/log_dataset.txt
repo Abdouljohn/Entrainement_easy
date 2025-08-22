@@ -1,0 +1,203 @@
+--------------------------------------------------------------------------------
+dataset_root: ../mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+dataset_root: ../mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+dataset_root: ../mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+dataset_root: ../mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+num samples: 2949
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+num samples: 2949
+num total samples of train: 2949 x 1.0 (total_data_usage_ratio) = 2949
+num samples of train per batch: 32 x 1.0 (batch_ratio) = 32
+--------------------------------------------------------------------------------
+Total_batch_size: 32 = 32
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+num samples: 2949
+num total samples of train: 2949 x 1.0 (total_data_usage_ratio) = 2949
+num samples of train per batch: 8 x 1.0 (batch_ratio) = 8
+--------------------------------------------------------------------------------
+Total_batch_size: 8 = 8
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+num samples: 2949
+num total samples of train: 2949 x 1.0 (total_data_usage_ratio) = 2949
+num samples of train per batch: 8 x 1.0 (batch_ratio) = 8
+--------------------------------------------------------------------------------
+Total_batch_size: 8 = 8
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/val/
+num samples: 522
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+num samples: 2949
+num total samples of train: 2949 x 1.0 (total_data_usage_ratio) = 2949
+num samples of train per batch: 8 x 1.0 (batch_ratio) = 8
+--------------------------------------------------------------------------------
+Total_batch_size: 8 = 8
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/val/
+num samples: 522
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+num samples: 2949
+num total samples of train: 2949 x 1.0 (total_data_usage_ratio) = 2949
+num samples of train per batch: 32 x 1.0 (batch_ratio) = 32
+--------------------------------------------------------------------------------
+Total_batch_size: 32 = 32
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/val/
+num samples: 522
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+num samples: 2949
+num total samples of train: 2949 x 1.0 (total_data_usage_ratio) = 2949
+num samples of train per batch: 32 x 1.0 (batch_ratio) = 32
+--------------------------------------------------------------------------------
+Total_batch_size: 32 = 32
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/val/
+num samples: 522
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+num samples: 2949
+num total samples of train: 2949 x 1.0 (total_data_usage_ratio) = 2949
+num samples of train per batch: 32 x 1.0 (batch_ratio) = 32
+--------------------------------------------------------------------------------
+Total_batch_size: 32 = 32
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/val/
+num samples: 522
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+num samples: 2949
+num total samples of train: 2949 x 1.0 (total_data_usage_ratio) = 2949
+num samples of train per batch: 32 x 1.0 (batch_ratio) = 32
+--------------------------------------------------------------------------------
+Total_batch_size: 32 = 32
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/val/
+num samples: 522
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+num samples: 2949
+num total samples of train: 2949 x 1.0 (total_data_usage_ratio) = 2949
+num samples of train per batch: 32 x 1.0 (batch_ratio) = 32
+--------------------------------------------------------------------------------
+Total_batch_size: 32 = 32
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/val/
+num samples: 522
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+num samples: 2949
+num total samples of train: 2949 x 1.0 (total_data_usage_ratio) = 2949
+num samples of train per batch: 32 x 1.0 (batch_ratio) = 32
+--------------------------------------------------------------------------------
+Total_batch_size: 32 = 32
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/val/
+num samples: 522
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+opt.select_data: ['train']
+opt.batch_ratio: ['1']
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/train/
+num samples: 2949
+num total samples of train: 2949 x 1.0 (total_data_usage_ratio) = 2949
+num samples of train per batch: 4 x 1.0 (batch_ratio) = 4
+--------------------------------------------------------------------------------
+Total_batch_size: 4 = 4
+--------------------------------------------------------------------------------
+dataset_root: mon_dataset/val/
+num samples: 522
+--------------------------------------------------------------------------------
